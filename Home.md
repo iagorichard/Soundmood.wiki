@@ -1,3 +1,5 @@
 Soundmood será um sistema de recomendação, que utiliza alguns mecanismos de busca personalizada para melhor atender o usuário. Com o advento do consumo e comércio eletrônico, os sistemas de recomendação tornaram-se extremamente atrativos e necessários.
 
 Com base nesse tipo de sistema, pensamos em criar para a disciplina de Projeto de Orientação a Objeto um sistema de recomendação musical. Este sistema surgerirá musicas a partir de informações do usuário como: Humor, o que está fazendo e gênero musical escolhido durante a execução do programa.
+
+A princípio, em nosso o usuário precisará de autenticação. Após autenticar, o usuário navegará pelas telas principais do sistema que são: A tela onde o usuário especificará o seu estado de HUMOR, após isto, o que ESTÁ FAZENDO, e por último, o gênero musical que deseja escutar. A partir desta informação, o sistema calculará e montará uma playlist com base no banco de dados. Utilizaremos JAVA como linguagem de programação e NetBeans como IDE. Utilizaremos também MySQL para o Banco de Dados e o padrão de projeto MVC. 
