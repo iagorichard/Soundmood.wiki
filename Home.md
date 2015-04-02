@@ -1,1 +1,3 @@
-Welcome to the Sound wiki!
+Soundmood será um sistema de recomendação, que utiliza alguns mecanismos de busca personalizada para melhor atender o usuário. Com o advento do consumo e comércio eletrônico, os sistemas de recomendação tornaram-se extremamente atrativos e necessários.
+
+Com base nesse tipo de sistema, pensamos em criar para a disciplina de Projeto de Orientação a Objeto um sistema de recomendação musical. Este sistema surgerirá musicas a partir de informações do usuário como: Humor, o que está fazendo e gênero musical escolhido durante a execução do programa.
