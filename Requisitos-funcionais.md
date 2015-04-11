@@ -1,7 +1,7 @@
 •	RF001: 
 	O sistema deverá efetuar cadastro do usuário: Permite que um usuário cadastre informações de acesso do usuário que deve ser utilizado na hora do login. Não deve haver outra maneira de começar a utilizar o sistema (entrada) <br/>
 •	RF002: 
-	O sistema deverá permitir o log in do usuário: Permite que o usuário utilize o nome de usuário e a senha previamente cadastrados no sistema para ter acesso a este.  Não há outra forma de entrada no sistema (entrada)<br/><br/>
+	O sistema deverá permitir o log in do usuário: Permite que o usuário utilize o nome de usuário e a senha previamente cadastrados no sistema para ter acesso a este.  Não há outra forma de entrada no sistema (entrada)<br/>
 •	RF003: 
 	O sistema deverá permitir o logoff do usuário: Permite que o usuário termine todas as suas atividades no sistema e saia do mesmo (saída)<br/>
 •	RF004: 
